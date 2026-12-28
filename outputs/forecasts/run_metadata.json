@@ -1,0 +1,31 @@
+{
+    "configuration": {
+        "project": "SWYNEX Demand Forecasting",
+        "task": "Task 4 - Package Reproducible Forecast",
+        "dataset": "practice-data.csv",
+        "date_column": "date",
+        "sku_column": "sku",
+        "target_column": "units",
+        "promotion_column": "promotion",
+        "frequency": "daily",
+        "forecast_origin": "2026-02-12",
+        "forecast_horizon": 11,
+        "models": [
+            {
+                "name": "Last Value",
+                "method": "last_value"
+            },
+            {
+                "name": "Moving Average 7",
+                "method": "moving_average",
+                "window": 7
+            }
+        ],
+        "missing_value_policy": "Do not invent or impute missing demand values",
+        "random_seed": 42
+    },
+    "input_file": "practice-data.csv",
+    "input_sha256": "493261720c19661447f1f1b9633a262fc0f0c373771622e0c071172c427c3082",
+    "forecast_rows": 66,
+    "forecast_file": "reproducible_forecast.csv"
+}

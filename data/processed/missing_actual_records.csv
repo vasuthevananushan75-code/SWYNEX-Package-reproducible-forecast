@@ -1,0 +1,3 @@
+date,sku,actual_units,last_value_prediction,moving_average_prediction,promotion
+2026-02-23,SKU-02,,31.0,33.285714285714285,
+2026-02-23,SKU-03,,37.0,31.714285714285715,

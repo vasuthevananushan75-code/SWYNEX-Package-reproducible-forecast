@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted,Accepted,PASS,Valid records: 160
+T02,Empty input,Rejected,Rejected,PASS,Empty dataset detected
+T03,Negative demand,Rejected,Rejected,PASS,Negative demand constraint checked
+T04,Reproducibility,Identical output,Identical output,PASS,SHA256 match: True
